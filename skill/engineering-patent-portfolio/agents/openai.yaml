@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Patent Portfolio"
+  short_description: "Evidence-backed patent splitting, drafting, equations, figures, and QA"
+  default_prompt: "Use $engineering-patent-portfolio to turn this engineering project into an evidence-backed patent portfolio and validate every deliverable."

@@ -1,0 +1,3 @@
+evidence_id,type,status,source_path,sha256,claim_ids,description
+E001,code,implemented,evidence/demo_controller.py,c244d36f68ef97e237d91dcd7314308556b74ad2086294a93bb75d6c5a7dcbdf,1;2,Anonymous implementation of pending-sample replacement and fail-closed selection
+E002,test,tested,evidence/test_demo_controller.py,3c67f018a69acae3d5d51f0568c3ba864d8a0cfb20e433e61f9caafb6a019909,1;2,Reproducible unit tests for latest-pending replacement and safety precedence

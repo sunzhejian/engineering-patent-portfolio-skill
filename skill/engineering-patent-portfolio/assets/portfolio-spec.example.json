@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "name": "PROJECT_NAME",
+    "jurisdiction": "CN",
+    "filing_target": "invention_patent",
+    "public_disclosure_cutoff": "YYYY-MM-DD",
+    "owner_review_status": "unconfirmed"
+  },
+  "portfolio": {
+    "strategy": "split_by_independent_technical_effect",
+    "candidates": [
+      {
+        "id": "P1",
+        "working_title": "CANDIDATE_TITLE",
+        "technical_problem": "TODO",
+        "indispensable_mechanism": "TODO",
+        "technical_effect": "TODO",
+        "independent_claim_evidence_ids": [],
+        "overlap_with": [],
+        "prior_art_risk": "unknown",
+        "disclosure_risk": "unknown",
+        "filing_priority": 1,
+        "status": "draft"
+      }
+    ]
+  },
+  "quality_gates": {
+    "require_real_evidence_for_independent_claims": true,
+    "allow_planned_evidence_in_claims": false,
+    "require_native_word_equations": true,
+    "require_editable_figures": true,
+    "require_secret_scan": true,
+    "require_current_official_rule_check": true
+  }
+}

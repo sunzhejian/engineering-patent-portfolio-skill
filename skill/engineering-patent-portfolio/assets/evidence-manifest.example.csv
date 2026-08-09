@@ -1,0 +1,5 @@
+evidence_id,type,status,source_path,sha256,claim_ids,description
+E001,code,implemented,path/to/source.ext,,1,Implemented control or processing logic
+E002,test,tested,path/to/test.ext,,1;2,Reproducible test for the claimed relationship
+E003,simulation,simulation,path/to/simulation-result.ext,,,Simulation evidence; do not present as field measurement
+E004,document,planned,,,,Planned feature; cannot support a claim

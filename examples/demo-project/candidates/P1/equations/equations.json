@@ -1,0 +1,17 @@
+{
+  "equations": [
+    {
+      "id": "1",
+      "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mrow><msubsup><mi>x</mi><mi>n</mi><mo>*</mo></msubsup><mo>=</mo><munder><mrow><mi mathvariant=\"normal\">arg</mi><mo> </mo><mi mathvariant=\"normal\">max</mi></mrow><mrow><mi>x</mi><mo>∈</mo><msub><mi>Q</mi><mi>n</mi></msub></mrow></munder><msub><mi>t</mi><mi>s</mi></msub><mfenced><mi>x</mi></mfenced></mrow></math>",
+      "symbols": {
+        "x_n*": "节点n当前选择的待处理样本",
+        "Q_n": "节点n尚未进入执行阶段的真实样本集合",
+        "t_s(x)": "样本x的采样时间"
+      },
+      "basis": "有限待处理集合上的最新时间选择定义",
+      "verification": "E002单元测试构造同节点新旧样本并验证输出",
+      "boundary": "仅适用于尚未进入执行阶段的样本；不取消执行中任务",
+      "evidence_ids": ["E001", "E002"]
+    }
+  ]
+}

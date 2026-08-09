@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="760" viewBox="0 0 1600 760">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#172554"/></linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-opacity=".25"/></filter>
+    <style>.h{font:700 42px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#fff}.p{font:21px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#b9c9e5}.card{fill:#fff;fill-opacity:.98;stroke:#8db1e8;stroke-width:1.5;filter:url(#s)}.k{font:700 52px 'Inter','Arial',sans-serif;fill:#1d4ed8}.t{font:700 24px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#1e2f4b}.d{font:18px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#64748b}.pill{font:700 18px 'Inter','Arial',sans-serif;fill:#064e3b;text-anchor:middle}.foot{font:17px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif;fill:#9fb4d5;text-anchor:middle}</style>
+  </defs>
+  <rect width="1600" height="760" fill="url(#bg2)"/>
+  <text x="90" y="92" class="h">可验证，而不是“看起来像专利”</text>
+  <text x="90" y="135" class="p">每次交付都输出机器可读报告、证据哈希和待人工复核项</text>
+  <rect x="1280" y="67" width="220" height="48" rx="24" fill="#d1fae5"/><text x="1390" y="99" class="pill">EVIDENCE FIRST</text>
+
+  <g transform="translate(90 205)"><rect width="330" height="360" rx="24" class="card"/><text x="32" y="75" class="k">5</text><text x="32" y="120" class="t">真实性状态</text><text x="32" y="165" class="d">implemented</text><text x="32" y="197" class="d">tested</text><text x="32" y="229" class="d">simulation</text><text x="32" y="261" class="d">planned</text><text x="32" y="293" class="d">unknown</text><text x="32" y="330" class="d">规划与未知不能支撑权利要求</text></g>
+  <g transform="translate(455 205)"><rect width="330" height="360" rx="24" class="card"/><text x="32" y="75" class="k">OMML</text><text x="32" y="120" class="t">原生 Word 公式</text><text x="32" y="172" class="d">MathML → MML2OMML.XSL</text><text x="32" y="208" class="d">公式对象数量复核</text><text x="32" y="244" class="d">符号、依据、验证、边界</text><text x="32" y="280" class="d">失败时拒绝文本或截图降级</text></g>
+  <g transform="translate(820 205)"><rect width="330" height="360" rx="24" class="card"/><text x="32" y="75" class="k">SVG</text><text x="32" y="120" class="t">可编辑专利附图</text><text x="32" y="172" class="d">黑白线稿与统一标号</text><text x="32" y="208" class="d">XML 结构可解析</text><text x="32" y="244" class="d">源文件与预览分离</text><text x="32" y="280" class="d">现场照片仅作证据附件</text></g>
+  <g transform="translate(1185 205)"><rect width="330" height="360" rx="24" class="card"/><text x="32" y="75" class="k">SHA-256</text><text x="32" y="120" class="t">可追溯交付</text><text x="32" y="172" class="d">证据文件完整性</text><text x="32" y="208" class="d">权利要求逐限制映射</text><text x="32" y="244" class="d">常见密钥模式扫描</text><text x="32" y="280" class="d">JSON 验收报告与警告</text></g>
+
+  <text x="800" y="650" class="foot">能力项不是授权率、准确率或法律结论；正式提交仍需当前官方工具与专业人员复核</text>
+</svg>

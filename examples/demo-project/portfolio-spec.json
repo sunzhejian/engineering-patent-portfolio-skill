@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "name": "Anonymous Telemetry Controller Demo",
+    "jurisdiction": "CN",
+    "filing_target": "workflow_demonstration_only",
+    "public_disclosure_cutoff": "2099-01-01",
+    "owner_review_status": "not_applicable_demo"
+  },
+  "portfolio": {
+    "strategy": "split_by_independent_technical_effect",
+    "candidates": [
+      {
+        "id": "P1",
+        "working_title": "一种节点遥测调度方法（匿名流程示例，非申请稿）",
+        "technical_problem": "避免同一节点的待处理旧样本累积",
+        "indispensable_mechanism": "仅在尚未进入执行阶段的范围内以同节点最新样本替换旧样本",
+        "technical_effect": "减少待处理队列中的过时状态，同时保留执行中任务",
+        "independent_claim_evidence_ids": ["E001", "E002"],
+        "overlap_with": [],
+        "prior_art_risk": "not_assessed_demo",
+        "disclosure_risk": "not_assessed_demo",
+        "filing_priority": 1,
+        "status": "workflow_demo_not_for_filing"
+      }
+    ]
+  },
+  "quality_gates": {
+    "require_real_evidence_for_independent_claims": true,
+    "allow_planned_evidence_in_claims": false,
+    "require_native_word_equations": true,
+    "require_editable_figures": true,
+    "require_secret_scan": true,
+    "require_current_official_rule_check": true
+  }
+}

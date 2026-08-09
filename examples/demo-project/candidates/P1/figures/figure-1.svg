@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#000"/>
+    </marker>
+    <style>
+      .box { fill:#fff; stroke:#000; stroke-width:2.4; }
+      .decision { fill:#fff; stroke:#000; stroke-width:2.4; }
+      .line { fill:none; stroke:#000; stroke-width:2.4; marker-end:url(#arrow); }
+      .join { fill:none; stroke:#000; stroke-width:2.4; }
+      .title { font:700 28px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .label { font:20px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .small { font:17px 'Noto Sans CJK SC','Microsoft YaHei',sans-serif; text-anchor:middle; }
+      .num { font:16px 'Times New Roman',serif; }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="758" fill="#fff" stroke="#000"/>
+  <text x="600" y="50" class="title">图1 节点最新待处理样本替换与安全优先处理流程</text>
+
+  <rect x="420" y="85" width="360" height="70" rx="8" class="box"/>
+  <text x="600" y="128" class="label">接收节点遥测样本</text><text x="790" y="105" class="num">101</text>
+  <path d="M600 155 V205" class="line"/>
+
+  <polygon points="600,205 790,285 600,365 410,285" class="decision"/>
+  <text x="600" y="278" class="label">同节点存在尚未执行</text>
+  <text x="600" y="307" class="label">的待处理样本？</text><text x="795" y="240" class="num">102</text>
+
+  <path d="M410 285 H255 V390" class="line"/>
+  <text x="330" y="270" class="small">否</text>
+  <rect x="100" y="390" width="310" height="76" rx="8" class="box"/>
+  <text x="255" y="436" class="label">加入待处理集合</text><text x="420" y="410" class="num">103</text>
+
+  <path d="M790 285 H945 V390" class="line"/>
+  <text x="865" y="270" class="small">是</text>
+  <rect x="790" y="390" width="310" height="76" rx="8" class="box"/>
+  <text x="945" y="423" class="label">以较新样本替换</text>
+  <text x="945" y="450" class="small">仅限尚未执行范围</text><text x="1110" y="410" class="num">104</text>
+
+  <path d="M255 466 V490 H600" class="join"/>
+  <path d="M945 466 V490 H600" class="join"/>
+  <path d="M600 490 V515" class="line"/>
+  <polygon points="600,515 760,575 600,635 440,575" class="decision"/>
+  <text x="600" y="567" class="label">样本有效且</text>
+  <text x="600" y="596" class="label">节点在线？</text><text x="770" y="540" class="num">105</text>
+
+  <path d="M440 575 H260 V665" class="line"/>
+  <text x="350" y="558" class="small">否</text>
+  <rect x="105" y="665" width="310" height="62" rx="8" class="box"/>
+  <text x="260" y="704" class="label">输出关闭动作</text><text x="425" y="682" class="num">106</text>
+
+  <path d="M760 575 H940 V665" class="line"/>
+  <text x="850" y="558" class="small">是</text>
+  <rect x="785" y="665" width="310" height="62" rx="8" class="box"/>
+  <text x="940" y="704" class="label">输出常规处理动作</text><text x="1105" y="682" class="num">107</text>
+</svg>
